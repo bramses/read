@@ -91,6 +91,8 @@ TODO
 - Spaced Repetition
 - World Building
 - Entity Maps
+- Converstions With Others
+- Let It Go
 
 # Software
 
@@ -107,6 +109,7 @@ TODO
 - LLMs
 - Google Image Search
 - Entity Print Outs
+- Plaud Voice Recorder/Wispr Flow
 - Make Your Own
 
 # Help Needed
