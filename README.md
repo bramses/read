@@ -65,7 +65,10 @@ And finally, for `R`, comprehension is a biochemical/metaphysical process of "kn
 Now that we know that comprehension is the root of all problems, let's see how these emerge in the real world. I will also apply quick rebuttal, but some of my rebuttals will only make sense after you read the "Solutions" section below.
 
 - "I need to finish this book/I feel guilty for dropping off halfway through/..."
-    - You don't need to finish every page of every book that you pick up. Why? (1) Your memory is not perfect, you will not retain it anyway. (2) No one is judging you, and if they are, that's their problem. (3) Assuming you could strive to reach the top 1% of readers at 50 books a year, and assuming you read over your entire adult life of 61 years (79-18) you will in total read just over 3000 books. As of 2026, there are over 110 million books on [ISBNDB](https://isbndb.com/). That means on the highest end you will interface with `0.00002%` of books in print. Do not get stuck on a book that is not for you.
+    - You don't need to finish every page of every book that you pick up. Why?
+        - Your memory is not perfect, you will not retain it anyway.
+        - No one is judging you, and if they are, that's their problem.
+        - Assuming you could strive to reach the top 1% of readers at 50 books a year, and assuming you read over your entire adult life of 61 years (79-18) you will in total read just over 3000 books. As of 2026, there are over 110 million books on [ISBNDB](https://isbndb.com/). That means on the highest end you will interface with `0.00002%` of books in print. Do not get stuck on a book that is not for you.
 - "I don't take any notes on what I'm reading/I stuff the margins with my thoughts and never return to them"
     - Two sides of the same coin. To consider oneself a serious reader without an external system is impossible as human flight. Your brain cannot do that work. We don't have the required machinery. However, making a thoughtless `C` is almost as bad as not having one at all. Strategy is critical.
 - "I only read physical books"
